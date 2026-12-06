@@ -1,0 +1,225 @@
+{
+  "note": "Educational reference dataset for ten important crops grown in India; not an official crop ranking or a trained image dataset. Verify locally.",
+  "crops": [
+    {
+      "id": "rice",
+      "name": "Rice",
+      "emoji": "🌾",
+      "diseases": [
+        {
+          "name": "Rice Blast",
+          "symptoms": "Common symptoms associated with Rice Blast may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Brown Spot",
+          "symptoms": "Common symptoms associated with Brown Spot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Bacterial Leaf Blight",
+          "symptoms": "Common symptoms associated with Bacterial Leaf Blight may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "emoji": "🌿",
+      "diseases": [
+        {
+          "name": "Leaf Rust",
+          "symptoms": "Common symptoms associated with Leaf Rust may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Powdery Mildew",
+          "symptoms": "Common symptoms associated with Powdery Mildew may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Karnal Bunt",
+          "symptoms": "Common symptoms associated with Karnal Bunt may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "maize",
+      "name": "Maize",
+      "emoji": "🌽",
+      "diseases": [
+        {
+          "name": "Turcicum Leaf Blight",
+          "symptoms": "Common symptoms associated with Turcicum Leaf Blight may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Common Rust",
+          "symptoms": "Common symptoms associated with Common Rust may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Maydis Leaf Blight",
+          "symptoms": "Common symptoms associated with Maydis Leaf Blight may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "emoji": "☁️",
+      "diseases": [
+        {
+          "name": "Cotton Leaf Curl Disease",
+          "symptoms": "Common symptoms associated with Cotton Leaf Curl Disease may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Bacterial Blight",
+          "symptoms": "Common symptoms associated with Bacterial Blight may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Alternaria Leaf Spot",
+          "symptoms": "Common symptoms associated with Alternaria Leaf Spot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "groundnut",
+      "name": "Groundnut",
+      "emoji": "🥜",
+      "diseases": [
+        {
+          "name": "Early Leaf Spot",
+          "symptoms": "Common symptoms associated with Early Leaf Spot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Late Leaf Spot",
+          "symptoms": "Common symptoms associated with Late Leaf Spot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Groundnut Rust",
+          "symptoms": "Common symptoms associated with Groundnut Rust may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "sugarcane",
+      "name": "Sugarcane",
+      "emoji": "🎋",
+      "diseases": [
+        {
+          "name": "Red Rot",
+          "symptoms": "Common symptoms associated with Red Rot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Smut",
+          "symptoms": "Common symptoms associated with Smut may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Pokkah Boeng",
+          "symptoms": "Common symptoms associated with Pokkah Boeng may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "soybean",
+      "name": "Soybean",
+      "emoji": "🫘",
+      "diseases": [
+        {
+          "name": "Soybean Rust",
+          "symptoms": "Common symptoms associated with Soybean Rust may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Frogeye Leaf Spot",
+          "symptoms": "Common symptoms associated with Frogeye Leaf Spot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Bacterial Pustule",
+          "symptoms": "Common symptoms associated with Bacterial Pustule may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "chickpea",
+      "name": "Chickpea",
+      "emoji": "🫛",
+      "diseases": [
+        {
+          "name": "Fusarium Wilt",
+          "symptoms": "Common symptoms associated with Fusarium Wilt may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Ascochyta Blight",
+          "symptoms": "Common symptoms associated with Ascochyta Blight may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Dry Root Rot",
+          "symptoms": "Common symptoms associated with Dry Root Rot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "emoji": "🌼",
+      "diseases": [
+        {
+          "name": "Alternaria Blight",
+          "symptoms": "Common symptoms associated with Alternaria Blight may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "White Rust",
+          "symptoms": "Common symptoms associated with White Rust may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Downy Mildew",
+          "symptoms": "Common symptoms associated with Downy Mildew may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    },
+    {
+      "id": "jute",
+      "name": "Jute",
+      "emoji": "🌱",
+      "diseases": [
+        {
+          "name": "Stem Rot",
+          "symptoms": "Common symptoms associated with Stem Rot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Anthracnose",
+          "symptoms": "Common symptoms associated with Anthracnose may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        },
+        {
+          "name": "Root Rot",
+          "symptoms": "Common symptoms associated with Root Rot may appear on leaves, stems or other plant parts. Symptoms vary by crop variety and conditions.",
+          "prevention": "Use healthy planting material, inspect crops regularly, maintain field hygiene and follow locally recommended integrated crop management. Confirm diagnosis with an agricultural expert."
+        }
+      ]
+    }
+  ]
+}

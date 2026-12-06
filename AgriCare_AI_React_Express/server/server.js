@@ -1,0 +1,9 @@
+const express=require('express'),cors=require('cors'),multer=require('multer'),path=require('path'),fs=require('fs');
+const app=express(),PORT=5000,db=require('./data/diseases.json'),dir=path.join(__dirname,'uploads');fs.mkdirSync(dir,{recursive:true});
+app.use(cors());app.use(express.json());app.use('/uploads',express.static(dir));
+const storage=multer.diskStorage({destination:dir,filename:(req,file,cb)=>cb(null,Date.now()+'-'+file.originalname.replace(/[^\w.-]/g,'_'))});
+const upload=multer({storage,limits:{fileSize:5*1024*1024},fileFilter:(req,f,cb)=>cb(null,['image/jpeg','image/png','image/webp'].includes(f.mimetype))});
+app.get('/api/health',(req,res)=>res.json({status:'ok'}));app.get('/api/crops',(req,res)=>res.json(db.crops.map(({id,name,emoji})=>({id,name,emoji}))));
+app.get('/api/diseases',(req,res)=>{let q=(req.query.q||'').toLowerCase(),crop=req.query.crop||'';res.json(db.crops.filter(c=>!crop||c.id===crop).flatMap(c=>c.diseases.map(d=>({...d,crop:c.name,cropId:c.id,emoji:c.emoji}))).filter(d=>JSON.stringify(d).toLowerCase().includes(q)))});
+app.post('/api/upload',upload.single('leafImage'),(req,res)=>{if(!req.file)return res.status(400).json({error:'Select a JPG, PNG or WEBP image (max 5 MB).'});let c=db.crops.find(x=>x.id===req.body.cropId);if(!c)return res.status(400).json({error:'Select a crop.'});res.json({crop:c.name,imageUrl:'/uploads/'+req.file.filename,storedResults:c.diseases,notice:'These are stored reference entries for the selected crop, NOT AI predictions. The uploaded image is not analysed.'})});
+app.listen(PORT,()=>console.log(`AgriCare API: http://localhost:${PORT}`));
